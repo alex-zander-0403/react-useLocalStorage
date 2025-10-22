@@ -1,12 +1,26 @@
-# React + Vite
+# 💾 React useLocalStorage Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Менеджер локального хранилища для React-приложений с кастомными хуками и готовыми компонентами
 
-Currently, two official plugins are available:
+## 🎯 О проекте
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Проект демонстрирует подход к работе с локальным хранилищем в React-приложениях. Вместо прямого использования `localStorage` предлагается элегантное решение на основе кастомных хуков, которое обеспечивает реактивность, обработку ошибок и синхронизацию между вкладками.
 
-## Expanding the ESLint configuration
+### 🎛️ Умный хук useLocalStorage
+- ✅ **Автоматическая синхронизация** между компонентами и вкладками
+- ✅ **Обработка ошибок** при работе с localStorage
+- ✅ **Функциональные обновления** как в useState
+- ✅ **JSON сериализация** из коробки
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Технологии
+
+- **React 18+** - современные хуки и паттерны
+- **Кастомные хуки** - переиспользуемая бизнес-логика
+- **LocalStorage API** - постоянное хранение данных
+- **CSS Modules** - изолированные стили компонентов
+
+### Как пример: Settings - управление настройками
+- Сохранение имени и данных
+- Выбор темы оформления
+- Выбор языка интерфейса
++ Автосохранение предпочтений
